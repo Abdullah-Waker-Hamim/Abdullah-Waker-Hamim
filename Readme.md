@@ -1,4 +1,3 @@
-# 💫 About Me:
 # 💫 About Me:<br><br>Hi, I'm Abdullah Waker Hamim —  <br>a Computer Science student passionate about programming, frontend development, and creative technology.<br><br>I work with C, C++, HTML, CSS, and Tailwind CSS. I'm currently learning JavaScript and React to improve my frontend development skills. I enjoy turning ideas into reality through code, building clean and responsive user interfaces, and exploring new technologies.<br><br>I'm always curious to learn new concepts, improve my skills, solve problems, and create something meaningful. My goal is to grow as a developer and build useful, creative, and user-friendly applications.<br><br>**Learn. Build. Create. Innovate. 🚀**
 
 
